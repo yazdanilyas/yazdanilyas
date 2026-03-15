@@ -128,7 +128,7 @@ Building side projects with **CMP/KMP** to explore true code sharing across Andr
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yazdanilyas&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=3DDC84&icon_color=3DDC84)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iyazdanilyas&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=3DDC84)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yazdanilyas&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=3DDC84)
 
 </div>
 
