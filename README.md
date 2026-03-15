@@ -5,8 +5,8 @@
 ### 7+ years building Android apps with millions of downloads
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com)
-[![Play Store](https://img.shields.io/badge/Play%20Store-Published%20Apps-3DDC84?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com)
-![Profile Views](https://komarev.com/ghpvc/?username=informatikasertifikasiya1-stack&style=flat-square&color=3DDC84)
+[![Play Store](https://img.shields.io/badge/Play%20Store-Published%20Apps-3DDC84?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=FamilyFam)
+![Profile Views](https://komarev.com/ghpvc/?username=yazdanilyas&style=flat-square&color=3DDC84)
 
 </div>
 
@@ -126,9 +126,9 @@ Building side projects with **CMP/KMP** to explore true code sharing across Andr
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=informatikasertifikasiya1-stack&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=3DDC84&icon_color=3DDC84)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yazdanilyas&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=3DDC84&icon_color=3DDC84)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=informatikasertifikasiya1-stack&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=3DDC84)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iyazdanilyas&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=3DDC84)
 
 </div>
 
